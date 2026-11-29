@@ -2,7 +2,7 @@
 
 **Mata Kuliah:** Pemrograman Web
 **Program Studi:** Teknik Informatika, Universitas Pelita Bangsa
-**Nama / NIM / Kelas:** [isi nama] / [isi NIM] / [isi kelas]
+**Rahsya Alfrendika / 312510339 / I253C:** 
 
 ---
 
