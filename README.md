@@ -174,7 +174,6 @@ Aturan `RewriteCond` dan `RewriteRule` meneruskan URL seperti `/Lab9Web/barang/l
 
 | Kendala | Penyebab | Solusi |
 |---|---|---|
-| [isi kendala yang benar-benar dialami] | [isi penyebab] | [isi solusi] |
 | *Contoh:* CSS tidak tampil | Path aset salah setelah dipindah ke `assets/css/` | Perbaiki `href` pada `header.php` |
 | *Contoh:* `Failed opening required` | Path file salah | Gunakan `__DIR__` untuk membentuk path |
 | *Contoh:* `Cannot redeclare function` | `functions.php` termuat lebih dari sekali | Gunakan `require_once` |
@@ -192,14 +191,9 @@ Aturan `RewriteCond` dan `RewriteRule` meneruskan URL seperti `/Lab9Web/barang/l
 9. `RewriteCond` menetapkan syarat (hanya jika bukan file/direktori fisik), sedangkan `RewriteRule` meneruskan URL ke `index.php?page=$1`.
 10. `config` untuk koneksi database, `views` untuk header/footer/dashboard, `helpers` untuk function umum (validasi, format), dan `modules` untuk halaman CRUD (list, add, edit, delete).
 
-## 10. Catatan Keamanan
 
-- Whitelist rute, tidak ada `require $_GET['page']`.
-- Output ditampilkan melalui `e()` (`htmlspecialchars`) untuk mencegah XSS.
-- Detail error database tidak ditampilkan ke pengguna (`error_log` + pesan umum).
-- Operasi tambah, ubah, dan hapus diproses lewat metode **POST** dengan validasi di server.
+<img width="1917" height="1078" alt="Cuplikan layar 2026-11-29 202912" src="https://github.com/user-attachments/assets/b424ae0d-a113-48cd-8b66-2a89f457e62a" />
+<img width="1916" height="1095" alt="image" src="https://github.com/user-attachments/assets/4dd6556e-d449-4948-81c0-07ee67f2251e" />
+<img width="1917" height="1037" alt="image" src="https://github.com/user-attachments/assets/46a37ec6-66ab-45dc-bd03-dfcc20f3d129" />
 
-## 11. Pengumpulan
-
-Repository: `https://github.com/[username]/Lab9Web`
 
