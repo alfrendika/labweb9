@@ -66,9 +66,11 @@ Lab9Web/
 │   ├── css/style.css
 │   └── js/
 └──
-<img width="1917" height="1076" alt="image" src="https://github.com/user-attachments/assets/167369c6-2c35-41d6-9885-7a424b73a7e8" />
               # bukti hasil pengujian untuk laporan
 ```
+<img width="1917" height="1076" alt="Cuplikan layar 2026-11-29 201703" src="https://github.com/user-attachments/assets/ebd7d8e0-79b1-4906-98b3-ff12db79bcbd" />
+
+
 
 | Direktori / File | Tanggung jawab |
 |---|---|
@@ -109,12 +111,12 @@ Dibuat folder `lab9_php_modular` berisi `pesan.php` dan `uji-include.php`. Nama 
 | `include` | Warning | Tetap dilanjutkan |
 | `require` | Fatal error | Dihentikan |
 
-> Screenshot: `screenshots/01-include-require.png`
+
 
 ### 6.2 Template Layout
 Dibuat `header.php`, `footer.php`, `home.php`, `about.php`, `kontak.php`, dan `style.css`. Setiap halaman memanggil template dengan `require_once __DIR__ . '/header.php'` dan `footer.php`, sehingga tampilan seragam dan perubahan navigasi cukup dilakukan di satu file.
 
-> Screenshot: `screenshots/02-template.png`
+
 
 ### 6.3 Function PHP
 Dipraktikkan function tanpa parameter, dengan parameter, dengan `return`, type declaration, dan nilai default. Function umum dipindahkan ke `helpers/functions.php`:
@@ -127,7 +129,7 @@ Dipraktikkan function tanpa parameter, dengan parameter, dengan `return`, type d
 
 Latihan tambahan: `konversiCelciusKeFahrenheit()`, `tentukanStatusNilai()`, `hitungTotal()`.
 
-> Screenshot: `screenshots/03-function.png`
+
 
 ### 6.4 Struktur Direktori
 Direktori `config`, `views`, `helpers`, `modules`, dan `assets` dibuat sesuai struktur pada bagian 4.
@@ -137,7 +139,7 @@ Direktori `config`, `views`, `helpers`, `modules`, dan `assets` dibuat sesuai st
 ### 6.5 Routing dengan Whitelist
 `index.php` memuat daftar rute dalam array `$routes`. Nilai `page` diperiksa dengan `is_string()` dan `array_key_exists()`. Jika tidak terdaftar, aplikasi mengirim status 404 dan menampilkan `views/404.php`. Input URL **tidak pernah** digabungkan langsung menjadi path file.
 
-> Screenshot: `screenshots/05-routing.png` dan `screenshots/06-halaman-404.png`
+
 
 ### 6.6 Integrasi dan Refactor CRUD (Praktikum 8)
 1. Project CRUD Praktikum 8 disalin sebagai project baru (project asli tidak diubah).
@@ -149,7 +151,7 @@ Direktori `config`, `views`, `helpers`, `modules`, dan `assets` dibuat sesuai st
 7. Semua tautan diubah menjadi pola `index.php?page=...`.
 8. Seluruh fitur CRUD diuji ulang.
 
-> Screenshot: `screenshots/07-crud-list.png`, `08-crud-tambah.png`, `09-crud-ubah.png`, `10-crud-hapus.png`
+
 
 ### 6.7 (Opsional) URL Rewrite dengan `.htaccess`
 Aturan `RewriteCond` dan `RewriteRule` meneruskan URL seperti `/Lab9Web/barang/list` ke `index.php?page=barang/list`. Fitur ini membutuhkan `mod_rewrite` aktif dan `AllowOverride All` pada konfigurasi Apache.
@@ -200,4 +202,4 @@ Aturan `RewriteCond` dan `RewriteRule` meneruskan URL seperti `/Lab9Web/barang/l
 ## 11. Pengumpulan
 
 Repository: `https://github.com/[username]/Lab9Web`
-URL repository dikirim melalui e-learning sesuai instruksi dosen.
+
