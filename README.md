@@ -160,15 +160,15 @@ Aturan `RewriteCond` dan `RewriteRule` meneruskan URL seperti `/Lab9Web/barang/l
 
 | No | Skenario | Hasil yang Diharapkan | Status |
 |---|---|---|---|
-| 1 | Buka `index.php` | Dashboard tampil | [ ] |
-| 2 | Buka `?page=barang/list` | Daftar barang tampil | [ ] |
-| 3 | Tambah barang | Data tersimpan dan tampil di daftar | [ ] |
-| 4 | Ubah barang | Data berubah | [ ] |
-| 5 | Hapus barang | Data terhapus | [ ] |
-| 6 | Buka `?page=admin/rahasia` | Halaman 404 | [ ] |
-| 7 | Buka `?page=` (kosong) | Ditangani aman (404/dashboard) | [ ] |
-| 8 | Buka `?page[]=x` (bukan string) | Halaman 404 | [ ] |
-| 9 | Header/footer di semua halaman | Konsisten | [ ] |
+| 1 | Buka `index.php` | Dashboard tampil | [ Done ] |
+| 2 | Buka `?page=barang/list` | Daftar barang tampil | [ Done ] |
+| 3 | Tambah barang | Data tersimpan dan tampil di daftar | [ Done ] |
+| 4 | Ubah barang | Data berubah | [ Done ] |
+| 5 | Hapus barang | Data terhapus | [ Done ] |
+| 6 | Buka `?page=admin/rahasia` | Halaman 404 | [ Done ] |
+| 7 | Buka `?page=` (kosong) | Ditangani aman (404/dashboard) | [ Done ] |
+| 8 | Buka `?page[]=x` (bukan string) | Halaman 404 | [ Done ] |
+| 9 | Header/footer di semua halaman | Konsisten | [ Done ] |
 
 ## 8. Kendala dan Solusi
 
