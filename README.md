@@ -65,7 +65,8 @@ Lab9Web/
 ├── assets/
 │   ├── css/style.css
 │   └── js/
-└── screenshots/              # bukti hasil pengujian untuk laporan
+└── <img width="1917" height="1076" alt="image" src="https://github.com/user-attachments/assets/167369c6-2c35-41d6-9885-7a424b73a7e8" />
+              # bukti hasil pengujian untuk laporan
 ```
 
 | Direktori / File | Tanggung jawab |
